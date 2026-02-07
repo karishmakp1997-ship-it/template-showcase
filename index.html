@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karishma - Fullstack Developer</title>
+
+    <!-- Same premium CDNs -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Animated Particle Background -->
+    <div class="particles-container"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-transparent">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#home">
+                <i class="fas fa-code text-warning me-2"></i>Karishma
+            </a>
+            <!-- Mobile menu toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-vh-100 d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-2 fw-bold mb-4 animate__animated" data-animation="fadeInLeft">
+                        Hi, I'm <span class="text-warning">karishma</span>
+                    </h1>
+                    <h2 class="display-5 fw-normal text-white mb-4" data-animation="fadeInLeft" data-delay="200">
+                        Fullstack Developer &
+                        <span class="text-warning typing-text"></span>
+                    </h2>
+                    <p class="lead text-white-50 mb-5" data-animation="fadeInLeft" data-delay="400">
+                        Chennai-based developer specializing in modern web apps, React, and cryptocurrency projects.
+                    </p>
+                    <div class="d-flex gap-3" data-animation="fadeInLeft" data-delay="600">
+                        <a href="#projects" class="btn btn-warning btn-lg px-5 py-3 fw-bold">
+                            <i class="fas fa-eye me-2"></i>View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg px-5 py-3 fw-bold">
+                            <i class="fas fa-message me-2"></i>Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <!-- FIXED Profile Card -->
+                    <div class="profile-card animate__animated" data-animation="zoomIn" data-delay="800">
+                        <div class="profile-avatar">
+                            <img src="https://play-lh.googleusercontent.com/NI2LVLN9yMcZfOf_sOu5jBnLrzZbPXcmWxOn3W0FbwTuBFwopt7LrblS5Wg6rRAb0g=w240-h480-rw"
+                                alt="Karishma Profile" class="profile-img shadow-lg">
+                        </div>
+                        <div class="mt-4">
+                            <h3 class="text-white fw-bold mb-3">Currently Open for Work</h3>
+                            <div class="live-badge">
+                                <span class="dot"></span> Available Now
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Projects Section -->
+<section id="projects" class="py-5">
+    <div class="container">
+        <h2 class="text-center display-4 fw-bold mb-5 text-white" data-animation="fadeInUp">
+            Featured Projects
+        </h2>
+        <div class="row" id="projects-grid">
+            
+            <!-- 🔥 1. LIVE CRYPTO DASHBOARD (Your main project) -->
+            <div class="col-lg-3 col-md-6 mb-5">
+                <div class="project-card h-100">
+                    <div class="project-image">
+                        <img src="https://multipurposethemes.com/wp-content/uploads/2024/09/Crypto-Admin-Templates-2-8.jpg">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="crypto-dashboard.html" class="btn btn-warning" target="_blank">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-light" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content p-4">
+                        <h4 class="fw-bold text-white mb-3">Live Crypto Dashboard</h4>
+                        <p class="text-white-50 mb-3 small">Real-time crypto tracker with CoinGecko API, live charts, search & glassmorphism design.</p>
+                        <div class="tech-tags">
+                            <span class="badge bg-dark me-1">Vanilla JS</span>
+                            <span class="badge bg-warning text-dark me-1">Chart.js</span>
+                            <span class="badge bg-success">API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 🔥 2. E-COMMERCE STORE -->
+            <div class="col-lg-3 col-md-6 mb-5">
+                <div class="project-card h-100">
+                    <div class="project-image">
+                        <img src="https://cdn.dribbble.com/userupload/15994853/file/original-8a78df62954674eaf775b5f191c6b28b.png?resize=752x&vertical=center" alt="E-commerce">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-warning">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-light">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content p-4">
+                        <h4 class="fw-bold text-white mb-3">E-commerce Store</h4>
+                        <p class="text-white-50 mb-3 small">Fullstack shopping cart with payment gateway & admin panel.</p>
+                        <div class="tech-tags">
+                            <span class="badge bg-primary me-1">React</span>
+                            <span class="badge bg-dark me-1">Node.js</span>
+                            <span class="badge bg-success">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 🔥 3. TODO APP / TASK MANAGER -->
+            <div class="col-lg-3 col-md-6 mb-5">
+                <div class="project-card h-100">
+                    <div class="project-image">
+                        <img src="https://s3-alpha.figma.com/hub/file/2383496523/9b26cbc9-5ad7-4e94-a911-64bfe7e886bb-cover.png">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-warning">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-light">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content p-4">
+                        <h4 class="fw-bold text-white mb-3">Task Manager</h4>
+                        <p class="text-white-50 mb-3 small">Responsive todo app with localStorage, drag-drop & dark mode.</p>
+                        <div class="tech-tags">
+                            <span class="badge bg-dark me-1">HTML/CSS</span>
+                            <span class="badge bg-warning text-dark me-1">JavaScript</span>
+                            <span class="badge bg-info">localStorage</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 🔥 4. WEATHER APP -->
+            <div class="col-lg-3 col-md-6 mb-5">
+                <div class="project-card h-100">
+                    <div class="project-image">
+                        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/c0e5a0177549717.64d8775cce614.png" alt="Weather App">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-warning">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-light">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content p-4">
+                        <h4 class="fw-bold text-white mb-3">Weather Dashboard</h4>
+                        <p class="text-white-50 mb-3 small">Real-time weather app with OpenWeatherMap API & animations.</p>
+                        <div class="tech-tags">
+                            <span class="badge bg-warning text-dark me-1">Vanilla JS</span>
+                            <span class="badge bg-info me-1">Weather API</span>
+                            <span class="badge bg-dark">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-dark">
+        <div class="container">
+            <h2 class="text-center display-4 fw-bold mb-5 text-white">Get In Touch</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form id="contact-form" class="row g-4">
+                        <div class="col-md-6">
+                            <input type="text" class="form-control premium-input" placeholder="Your Name">
+                        </div>
+                        <div class="col-md-6">
+                            <input type="email" class="form-control premium-input" placeholder="Email">
+                        </div>
+                        <div class="col-12">
+                            <textarea class="form-control premium-input" rows="5" placeholder="Your Message"></textarea>
+                        </div>
+                        <div class="col-12 text-center">
+                            <button type="submit" class="btn btn-warning btn-lg px-5 py-3 fw-bold">
+                                <i class="fas fa-paper-plane me-2"></i>Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="portfolio.js"></script>
+</body>
+
+</html>
